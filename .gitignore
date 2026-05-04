@@ -1,0 +1,100 @@
+### --- OS (Operating System) --- ###
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+### --- IDEs & Editors --- ###
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+### --- C / C++ --- ###
+# 빌드 결과물 및 오브젝트 파일
+*.o
+*.obj
+*.out
+*.exe
+*.app
+# 빌드 디렉토리
+build/
+bin/
+Debug/
+Release/
+ipch/
+.vs/
+# CMake 결과물
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+
+### --- Python --- ###
+__pycache__/
+*.py[cod]
+*$py.class
+# 가상환경
+.venv/
+venv/
+env/
+# 배포 및 빌드
+dist/
+build/
+*.egg-info/
+# 주피터 노트북 체크포인트
+.ipynb_checkpoints
+
+### --- Node.js / JavaScript (Web) --- ###
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.env
+.env.local
+.env.development.local
+
+### --- Java --- ###
+*.class
+*.log
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+### --- AI / ML (Data Science) --- ###
+# 대용량 데이터셋 및 모델 (확장자 예시)
+*.npy
+*.npz
+*.pkl
+*.h5
+*.pb
+*.pt
+*.pth
+*.ckpt
+# 로그 (Tensorboard 등)
+runs/
+logs/
+
+### --- Backup & Archives --- ###
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.bak
+*.tmp
